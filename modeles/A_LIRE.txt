@@ -1,0 +1,5 @@
+﻿Modèles utilisés par l'application (format JSON de XGBoost, enregistrés avec save_model) :
+- binary_model.json   (notebook classification-binaire : BENIGN / MALICIOUS)
+- attack_model.json   (notebook attack-classification : 14 types d'attaques)
+Sans binary_model.json, l'application ne peut pas faire de prédiction.
+Sans attack_model.json, elle détecte les attaques mais n'en donne pas le type.

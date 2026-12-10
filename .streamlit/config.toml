@@ -1,0 +1,6 @@
+[theme]
+base = "light"
+primaryColor = "#9b86e0"            # lilas (curseurs, boutons, sélection)
+backgroundColor = "#f4f2ff"
+secondaryBackgroundColor = "#e9e4ff"
+textColor = "#4a4570"
